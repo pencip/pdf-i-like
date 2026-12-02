@@ -35,13 +35,13 @@ export const MobileNavbar: React.FC<MobileNavbarProps> = ({ activeTab, setActive
                     </div>
                     <div className="flex flex-col">
                         <div className="flex items-center gap-1 whitespace-nowrap">
-                            <span className="font-extrabold text-lg tracking-tight text-white"> I-LIKE  </span>
+                            <span className="font-extrabold text-lg tracking-tight text-slate-900 dark:text-white"> I-LIKE  </span>
                             <span className="font-extrabold text-lg tracking-tight bg-gradient-to-r from-pink-500 to-rose-400 bg-clip-text text-transparent"> PDF </span>
                         </div>
                     </div>
                 </button>
                 <div className="flex-1" />
-                <button type="button" onClick={() => setMobileMenuOpen((previous) => !previous)} className="shrink-0 p-2 rounded-lg bg-[#1c1935] border border-purple-500/20 text-purple-200" aria-label={mobileMenuOpen ? 'Tutup menu' : 'Buka menu'} aria-expanded={mobileMenuOpen}>
+                <button type="button" onClick={() => setMobileMenuOpen((previous) => !previous)} className="shrink-0 p-2 rounded-lg bg-purple-100 dark:bg-[#1c1935] border border-purple-500/20 text-purple-800 dark:text-purple-200" aria-label={mobileMenuOpen ? 'Tutup menu' : 'Buka menu'} aria-expanded={mobileMenuOpen}>
                     {mobileMenuOpen ? (
                         <X className="w-5 h-5" />
                     ) : (
@@ -50,17 +50,17 @@ export const MobileNavbar: React.FC<MobileNavbarProps> = ({ activeTab, setActive
                 </button>
             </div>
             {mobileMenuOpen && (
-                <div className="absolute top-full right-0 left-0 mt-3 p-4 rounded-2xl bg-[#141226] border border-purple-500/30 shadow-2xl backdrop-blur-xl animate-in fade-in slide-in-from-top-2 z-50">
+                <div className="absolute top-full right-0 left-0 mt-3 p-4 rounded-2xl bg-white dark:bg-[#141226] border border-purple-500/30 shadow-2xl animate-in fade-in slide-in-from-top-2 z-50">
                     <nav className="flex flex-col gap-1.5" aria-label="Navigasi mobile">
                         {mobileTabs.map((tab) => (
-                            <button key={tab.id} type="button" onClick={() => handleNavigation(tab.id)} className={`w-full text-left px-3 py-2 text-sm font-semibold rounded-lg transition-colors ${ activeTab === tab.id ? 'bg-purple-600 text-white' : 'text-purple-200 hover:bg-white/5'}`} >
+                            <button key={tab.id} type="button" onClick={() => handleNavigation(tab.id)} className={`w-full text-left px-3 py-2 text-sm font-semibold rounded-lg transition-colors ${ activeTab === tab.id ? 'bg-purple-600 text-white' : 'text-purple-800 dark:text-purple-200 hover:bg-purple-100 dark:hover:bg-white/5'}`} >
                                 {tab.label}
                             </button>
                         ))}
                     </nav>
                     <div className="h-px bg-purple-500/20 my-3" />
                     <div className="flex flex-col gap-3">
-                        <button type="button" onClick={() => { onOpenHelp(); closeMenu(); }} className="flex items-center gap-2 text-xs text-purple-200 hover:text-white" >
+                        <button type="button" onClick={() => { onOpenHelp(); closeMenu(); }} className="flex items-center gap-2 text-xs text-purple-800 dark:text-purple-200 hover:text-purple-900 dark:hover:text-white" >
                             <HelpCircle className="w-4 h-4" />
                             <span>Bantuan</span>
                         </button>

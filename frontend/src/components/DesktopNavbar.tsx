@@ -22,7 +22,7 @@ export const DesktopNavbar: React.FC<DesktopNavbarProps> = ({ activeTab, setActi
                 <div>
                     <div className="flex items-center gap-1">
 
-                        <span className={`font-extrabold text-xl tracking-tight ${darkMode ? 'text-white' : 'text-slate-900'}`}> I-LIKE </span>
+                        <span className={`font-extrabold text-xl tracking-tight ${darkMode ? 'text-slate-900 dark:text-white' : 'text-slate-900'}`}> I-LIKE </span>
 
                         <span className="font-extrabold text-xl tracking-tight bg-gradient-to-r from-pink-500 to-rose-400 bg-clip-text text-transparent"> PDF </span>
                     </div>
@@ -30,15 +30,15 @@ export const DesktopNavbar: React.FC<DesktopNavbarProps> = ({ activeTab, setActi
             </button>
             <Navigation activeTab={activeTab} setActiveTab={setActiveTab} />
             <div className="hidden lg:flex items-center gap-2.5">
-                <button onClick={onOpenHelp} className="flex items-center gap-1 text-xs text-purple-200/80 hover:text-white px-2 py-1.5 rounded-md hover:bg-white/5 transition-colors">
+                <button onClick={onOpenHelp} className="flex items-center gap-1 text-xs text-slate-600 dark:text-purple-200/80 hover:text-purple-900 dark:hover:text-white px-2 py-1.5 rounded-md hover:bg-purple-100 dark:hover:bg-white/5 transition-colors">
                     <HelpCircle className="w-4 h-4" />
                     <span>Bantuan</span>
                 </button>
-                <button onClick={() => setDarkMode(!darkMode)} className="p-1.5 rounded-full bg-[#1c1935] border border-purple-500/20 hover:border-purple-400/40 text-amber-300 transition-colors" title={darkMode ? 'Mode Gelap Aktif' : 'Mode Terang Aktif'}>
+                <button onClick={() => setDarkMode(!darkMode)} className="p-1.5 rounded-full bg-purple-100 dark:bg-[#1c1935] border border-purple-500/20 hover:border-purple-400/40 text-amber-300 transition-colors" title={darkMode ? 'Mode Gelap Aktif' : 'Mode Terang Aktif'}>
                     {darkMode ? (
                         <Sun className="w-4 h-4 fill-amber-400" />
                     ) : (
-                        <Moon className="w-4 h-4 text-slate-300" />
+                        <Moon className="w-4 h-4 text-purple-700 dark:text-slate-300" />
                     )}
                 </button>
             </div>

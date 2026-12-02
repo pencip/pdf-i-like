@@ -23,9 +23,9 @@ export default function App() {
   };
 
   return (
-    <div className={`min-h-screen flex flex-col font-sans transition-colors duration-200 ${ darkMode ? 'bg-[#0b0c16] text-slate-100' : 'bg-slate-50 text-slate-900' }`} >
-      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[350px] bg-purple-600/10 blur-[130px] pointer-events-none rounded-full" />
-      <div className="fixed top-32 right-10 w-[400px] h-[300px] bg-pink-600/10 blur-[120px] pointer-events-none rounded-full" />
+    <div className={`min-h-screen flex flex-col font-sans transition-colors duration-300 ${ darkMode ? 'dark bg-[#0b0c16] text-slate-100' : 'bg-slate-50 text-slate-900' }`} >
+      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[350px] bg-purple-600/10 blur-[130px] pointer-events-none transform-gpu rounded-full" />
+      <div className="fixed top-32 right-10 w-[400px] h-[300px] bg-pink-600/10 blur-[120px] pointer-events-none transform-gpu rounded-full" />
       <Header
         activeTab={activeTab}
         setActiveTab={setActiveTab}
