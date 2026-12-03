@@ -5,9 +5,6 @@ LibreOffice -> pdf2docx
 php artisan make:command CleanTemporaryFiles
 
 
-Iya, Mariono. Project I Like PDF sudah sesuai untuk mengisi tugas tersebut. Kamu bisa menggunakan proyek yang sedang kamu buat sebagai bahan tugas. Berikut contoh isi setiap bagian yang bisa langsung kamu salin.
-
-Contoh pengisian tugas
 
 # 1. Nama Proyek
 
@@ -41,25 +38,4 @@ Mengembangkan aplikasi berbasis web yang dapat membantu pengguna mengonversi fil
 
 * File disimpan sementara dan dihapus secara otomatis setelah melewati batas waktu yang ditentukan.
 
-## Apakah sudah sesuai?
-
-Ya, sesuai
-
-Isi tersebut sudah mencakup nama proyek, latar belakang, permasalahan, tujuan sistem, dan ruang lingkup. Ruang lingkupnya juga sesuai dengan fitur backend yang sudah kamu buat.
-
-Saran: Jika tugas ini untuk proposal atau perencanaan proyek, gunakan kata akan dikembangkan pada bagian tujuan dan ruang lingkup. Jika tugasnya melaporkan proyek yang sudah dibuat, gunakan telah dikembangkan.
-
-
-git branch -M main
-git branch
-
-
-fronend
-
-npm install react-router-dom
-
-Tekan Ctrl + Shift + P.
-
-
-
-Ketik TypeScript: Restart TS Server.
+ver.
